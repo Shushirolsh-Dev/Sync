@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sync ⚽ Football Edits & Updates</title>
+  <meta name="description" content="The best football edits, player updates and viral moments ⚽ Follow @sync_futbol001 on Instagram!"/>
+
+  <!-- Instagram / Social preview -->
+  <meta property="og:title" content="Sync ⚽" />
+  <meta property="og:description" content="Football edits & daily updates 🔥 Follow @sync_futbol001" />
+  <meta property="og:image" content="https://yourdomain.com/preview.jpg" /> <!-- optional: add a preview image later -->
+  <meta property="og:url" content="https://yoursyncpage.com" />
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0d1b9e 0%, #c41d42 100%);
+      color: white;
+      font-family: 'Roboto', sans-serif;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Rotating footballs background */
+    .football-bg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.15;
+    }
+    .football {
+      position: absolute;
+      width: 80px;
+      animation: float 15s infinite linear;
+    }
+    .football:nth-child(1) { top: 10%; left: 10%; animation-duration: 18s; }
+    .football:nth-child(2) { top: 20%; right: 15%; animation-duration: 22s; animation-direction: reverse; }
+    .football:nth-child(3) { bottom: 15%; left: 20%; animation-duration: 20s; }
+    .football:nth-child(4) { bottom: 30%; right: 10%; animation-duration: 25s; animation-direction: reverse; }
+    .football:nth-child(5) { top: 50%; left: 5%; animation-duration: 16s; }
+
+    @keyframes float {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      100% { transform: translate(100vw, 100vh) rotate(3600deg); }
+    }
+
+    .content {
+      position: relative;
+      z-index: 10;
+      padding: 20px;
+    }
+
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 4.5rem;
+      margin: 0;
+      text-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin: 10px 0 30px;
+      opacity: 0.9;
+    }
+
+    .ig-btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      color: white;
+      font-size: 1.8rem;
+      font-weight: bold;
+      padding: 20px 50px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      transition: all 0.3s;
+      margin-top: 20px;
+    }
+
+    .ig-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    }
+
+    .ig-btn span {
+      display: block;
+      font-size: 1rem;
+      margin-top: 5px;
+      opacity: 0.9;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    /* Instant redirect if someone visits /ig or /instagram */
+    <script>
+      const path = window.location.pathname.substring(1).toLowerCase();
+      if (path === "ig" || path === "instagram" || path === "") {
+        window.location.replace("https://www.instagram.com/sync_futbol001?igsh=c244MHFhZXNvenV4");
+      }
+    </script>
+  </style>
+</head>
+<body>
+
+  <div class="football-bg">
+    <img src="https://purepng.com/public/uploads/large/purepng.com-soccer-ballsoccerballfootballfootball-game-1701528183633bsaow.png" class="football" alt="">
+    <img src="https://purepng.com/public/uploads/large/purepng.com-soccer-ballsoccerballfootballfootball-game-1701528183633bsaow.png" class="football" alt="">
+    <img src="https://purepng.com/public/uploads/large/purepng.com-soccer-ballsoccerballfootballfootball-game-1701528183633bsaow.png" class="football" alt="">
+    <img src="https://purepng.com/public/uploads/large/purepng.com-soccer-ballsoccerballfootballfootball-game-1701528183633bsaow.png" class="football" alt="">
+    <img src="https://purepng.com/public/uploads/large/purepng.com-soccer-ballsoccerballfootballfootball-game-1701528183633bsaow.png" class="football" alt="">
+  </div>
+
+  <div class="content">
+    <h1>SYNC</h1>
+    <h2>Best Football Edits & Daily Updates ⚽</h2>
+    
+    <a href="https://www.instagram.com/sync_futbol001?igsh=c244MHFhZXNvenV4" 
+       class="ig-btn" 
+       target="_blank">
+       Follow @sync_futbol001
+       <span>Tap here for fire edits 🔥</span>
+    </a>
+  </div>
+
+  <footer>© 2025 Sync Futbol</footer>
+
+</body>
+  </html>
